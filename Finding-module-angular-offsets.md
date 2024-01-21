@@ -1,1 +1,1 @@
-placeholder!
+Alright, if you're here, I'm assuming you need to set your angular offsets for the modules! If you don't, unwanted behaviours, such as spinning in circles, not driving straight, and gear/module wear are not only common, but also practically inevitable. 
