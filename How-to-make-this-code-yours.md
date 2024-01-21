@@ -1,4 +1,4 @@
-So, you want to adapt this code for other robots? This should be pretty easy and can be done in just # steps!
+So, you want to adapt this code for other robots? This should be pretty easy and can be done in just a couple steps!
 
 1. Clone and open up the repo in your chosen code editor (probably VSCode).
 2. Navigate to src/main/java/utils/Constants.java
