@@ -1,0 +1,2 @@
+Welcome to the Metrobots Swerve 2023 wiki! I know it may be named RobustSturdy2, but that's just a team inside joke! This is a first year piece of robot code, written by Mateo Johnson! This wiki will be your source for not only understanding the swerve code, but also for adapting it for your own robot! I am mediocre programmer, and wrote this on about 1300mg of caffeine, so please feel free to notify me if there are any issues!
+
